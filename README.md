@@ -13,6 +13,7 @@
 ### ho1aas@MyMacBookAir ~ % cat myCVEs
 | CVE ID | INFO | CVSS | REF |
 |-----|-----|:---:|:---:|
+| [CVE-&#8205;2026-&#8205;138348](https://www.cve.org/CVERecord?id=CVE-2026-138348) | Apache Pinot: Unsafe handling of time-series query plans in the server worker | [🔴&#8205;8.8](https://nvd.nist.gov/vuln/detail/cve-2026-138348) | [1️⃣](https://www.openwall.com/lists/oss-security/2026/12/17/1) [2️⃣](https://security.apache.org/projects/pinot/#CVE-2026-138348)|
 | [CVE-&#8205;2026-&#8205;136456](https://www.cve.org/CVERecord?id=CVE-2026-136456) | Apache Pinot: Broker administration authentication bypass with ZooKeeper-backed Basic Auth | [🔴&#8205;9.8](https://nvd.nist.gov/vuln/detail/cve-2026-136456) | [1️⃣](https://www.openwall.com/lists/oss-security/2026/12/17/1) [2️⃣](https://security.apache.org/projects/pinot/#CVE-2026-136456)|
 | [CVE-&#8205;2026-&#8205;115748](https://www.cve.org/CVERecord?id=CVE-2026-115748) | Apache Vysper: Authorization bypass | [🔴&#8205;8.8](https://nvd.nist.gov/vuln/detail/cve-2026-115748) | [1️⃣](https://www.openwall.com/lists/oss-security/2026/10/23/21) |
 | [CVE-2026-110748](https://www.cve.org/CVERecord?id=CVE-2026-110748) | Apache SIS: CWE-22: improper limitation of paths to GML, GeoTIFF, NADCON or NTv2 files | [🟡&#8205;5.5](https://nvd.nist.gov/vuln/detail/cve-2026-110748) | [1️⃣](https://security.apache.org/projects/sis/#CVE-2026-110748)<br>[2️⃣](https://lists.apache.org/thread/j43dd1okv97o0qygbox381l01rsszsln) |
