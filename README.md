@@ -50,6 +50,7 @@
 ### ho1aas@MyMacBookAir ~ % cat myCredits
 | CREDIT INFO | REF |
 |---|:---:|
+| Apache Ossie: fix(omni): validate stashed output file paths on export | [1️⃣](https://github.com/apache/ossie-converters/pull/55) |
 | Apache OpenJPA: [OPENJPA-3057] Slice target hint and QueryTargetPolicy are ignored by bulk UPDATE and native bulk statements issue | [1️⃣](https://github.com/apache/openjpa/pull/253) |
 | Apache SIS: SQL injection on MySQL/MariaDB via missing backslash escaping issue | [1️⃣](https://sis.apache.org/release-notes/1.7.html#security) |
 | Apache SIS: Reported CWE-918 SSRF and local-file disclosure via xlink:href resolution during XML unmarshalling issue | [1️⃣](https://sis.apache.org/release-notes/1.7.html#security) |
